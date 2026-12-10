@@ -19,3 +19,11 @@
 - Committed my first real code file to GitHub and logged Day 1 in my physical diary.
 **Next Target (Day 02 — Dec 10, 5:00 AM):**
 - C++ `cin` user input + `if / else if / else` condition drills.
+- ### Day 02 — December 10, 2026
+**Focus:** C++ Decision Making & Loops + Python Lists, Loops & Dictionaries.
+**What I Did:**
+- C++: Built `day02_largest_of_three.cpp` (fixed `>=` tie edge case), `day02_cut_tracker.cpp`, `day02_table.cpp`, and backward-loop `day02_sum_n.cpp`.
+- Python: Built interactive `[calories, protein]` macro calculator, single-pass weight stats loop, and dictionary protein lookup (`day02_food_db.py`).
+**Next Target (Day 03 — Dec 11, 5:00 AM):**
+- C++ `while` loops, digit manipulation (`%` and `/`), and basic C++ arrays.
+
